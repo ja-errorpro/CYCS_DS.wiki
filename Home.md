@@ -13,7 +13,7 @@ Ch1. Recursion
 ---
 
 - [遞迴概念 Recursion Concept](/ja-errorpro/CYCS_DS/wiki/Recursion)
-- [作業一 DS1ex1Note](/w_NNjW25TsCQGiWrzXnE-Q)
+- [作業一 DS1ex1Note](/ja-errorpro/CYCS_DS/wiki/DS1ex1Note)
 
 Ch2. Data Abstraction
 ---
