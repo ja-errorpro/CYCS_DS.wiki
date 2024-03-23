@@ -8,6 +8,7 @@ Author: 黃乙家
 
 本頁網址：
 - [Hackmd](https://hackmd.io/@CompileErr0r/SJptHARAh)
+- [GitHub Wiki](/ja-errorpro/CYCS_DS/wiki)
 
 Ch1. Recursion
 ---
