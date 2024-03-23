@@ -12,7 +12,7 @@ Author: 黃乙家
 Ch1. Recursion
 ---
 
-- [遞迴概念 Recursion Concept](/To_13_ARTJSdgZLuY4xhiA)
+- [遞迴概念 Recursion Concept](/ja-errorpro/CYCS_DS/wiki/Recursion)
 - [作業一 DS1ex1Note](/w_NNjW25TsCQGiWrzXnE-Q)
 
 Ch2. Data Abstraction
